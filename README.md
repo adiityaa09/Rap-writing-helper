@@ -4,6 +4,8 @@
 
 Lyric Pad is a specialized React web application designed exclusively for aspiring rappers, poets, and lyricists. It provides a structured, responsive, and distraction-free environment to organize projects, count syllables dynamically, write bars efficiently, and look up rhymes—all housed in a stunning dark-themed UI.
 
+## 🚀 Live Demo
+**Play with the live web version here:** [https://adiityaa09.github.io/Rap-writing-helper/](https://adiityaa09.github.io/Rap-writing-helper/)
 ## Problem Statement
 Writing flows and complex rhymes can get messy in standard text editors or cluttered note apps. Aspirants often jump between a notes app to write, a web browser to lookup Datamuse/RhymeZone, and try to count syllables on their fingers. Lyric Pad solves this by centralizing the creative process into one cohesive studio environment.
 
